@@ -1,8 +1,3 @@
-![BEC Vortex Banner](readme%20images/main%20starting%20banner%20new.png)
-
-<div align="center">
-
-
 
 ### A full-stack, ARCH LINUX-inspired campus management operating system for Basaveshwar Engineering College, Bagalkot
 
@@ -13,7 +8,6 @@
 [![Socket.IO](https://img.shields.io/badge/Socket.IO-4.x-black?logo=socket.io)](https://socket.io/)
 [![LiveKit](https://img.shields.io/badge/LiveKit-Realtime%20Voice-orange)](https://livekit.io/)
 
-**[Live Demo →](https://becvortex.onrender.com)**
 
 </div>
 
@@ -97,12 +91,6 @@ It is not a dashboard. It is not a portal. It is an **OS**.
 │  [📁] [🪪] [🌐] [⊞] [>_] [⚙️] [🗑️]                    [🎙️ ARIA]    │  ← Dock
 └──────────────────────────────────────────────────────────────────────┘
 ```
-
-![Desktop View 1](readme%20images/desktop%201.png)
-
-![Desktop View 2](readme%20images/desktop%202.png)
-
-![Desktop View 3](readme%20images/desktop%203.png)
 
 ---
 
@@ -971,3 +959,4 @@ Built with ❤️ for **Basaveshwar Engineering College**, Bagalkot, Karnataka
 *Established 1964 — VTU Affiliated*
 
 </div>
+
